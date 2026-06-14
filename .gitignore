@@ -1,0 +1,20 @@
+# --- Python (backend) ---
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# базы данных — локальные, создаются при старте / тестах
+*.db
+
+# секреты (шаблон .env.example остаётся в репозитории)
+backend/.env
+
+# --- Node (frontend) ---
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# --- ОС и инструменты ---
+.DS_Store
+.claude/
